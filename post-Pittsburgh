@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+ 
+  <title>Pittsburgh in the Fall: Historic Inclines & A Little Steelers Pride</title>
+<meta name="description" content=" " Fall colors, mountain climbs, good food, and a little Pittsburgh history. Who knew a weekend in Pennsylvania would involve so much walking?"/>
+  
+  <link rel="stylesheet" href="style.css"/>  
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__name">Yes We <span>Travel</span> Too</span>
+        <span class="brand__tag"><span class="brand__plane">✈</span> A Melanated Travel Journal</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" onclick="this.parentElement.querySelector('.site-nav').classList.toggle('open')">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="blog.html">Journal</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="places.html">Places Traveled</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="page-hero__eyebrow eyebrow">Domestic · Pennsylvania · Pittsburgh</p>
+        <h1 style="max-width: 18ch;">Pittsburgh in the Fall</h1>
+      </div>
+    </section>
+
+    <article class="post-article">
+      <div class="wrap">
+        <div class="post-article__wrap">
+
+          <div class="post-article__meta">
+            <span>October 2026</span>
+            <span>·</span>
+            <span>Pittsburgh,Pennsylvania</span>
+            <span>·</span>
+            <span>5 min read</span>
+          </div>
+
+         <<img src="Pittsburgh-aerial-view.jpg" alt="Duquense Incline, Pittsburgh Pennsylvania" class="post-hero-img"/>
+
+          <div class="post-article__body">
+
+<p>" Fall colors, mountain climbs, good food, and a little Pittsburgh history. Who knew a weekend in Pennsylvania would involve so much walking?"</p>
+<p> There is something about traveling in October that makes you appreciate the beauty of a destination just a little more. The weather is changing, the leaves are showing off, and suddenly every drive feels like you're riding through a postcard. Pittsburgh, Pennsylvania, did not disappoint!</p>
+<p>As soon as we arrived for our weekend getaway, we were greeted by a beautiful display of fall foliage. The mountainsides were lined with trees dressed in shades of green, brown, red, and copper. It was as if Mother Nature had decided to pull out every color in her fall collection. The October weather was also living up to its name, giving us that crisp fall feeling that makes you want to grab a jacket and explore. And explore we did!</p>
+
+<h2>Historic Inclines & Mountain Views</h2>
+<p> Once we settled in, we headed out to explore Pittsburgh, starting with Point State Park and the surrounding area. During our adventure, we spotted a chapel sitting high above street level that immediately caught our attention. Naturally, we decided we needed to find our way up there. But first, we had an incline to conquer!</p>
+
+<h3> Taking a Ride on the Duquesne Incline</h3>
+<p>Sometimes the best way to see a city is to take the scenic route, even if that scenic route involves riding up the side of a mountain in a wooden cable car.</p>
+<p>We made our way to the Duquesne Incline, one of Pittsburgh's historic cable railways. The inclines were originally built to transport workers, including those employed in Pittsburgh's steel industry, up and down Mount Washington. At one point, the city had 24 inclines and 17 of those were passenger inclines, and today, two historic inclines remain in operation: the Duquesne Incline and the Monongahela Incline.</p>
+
+<p>The moment we arrived, we realized this wasn't your typical transportation experience. These cable cars have an old-fashioned charm, with wooden interiors, cable lines, and vintage lighting. It was like stepping into a little piece of Pittsburgh's history.</p>
+<p>There was just one small detail we hadn't quite prepared for - - exact change!</p>
+<p>After scrambling to gather enough cash for our round-trip tickets, we made our way to board. And while the experience was fascinating, I couldn't help but wonder what would happen if the cable car got stuck halfway up or down the mountain. I mean, the views are beautiful, but I wasn't trying to become part of a historical incident!</p>
+<p>The ride itself was an experience worth having. Once we reached the top, we stepped into the station, which features displays showcasing the history of the Duquesne Incline and its role in Pittsburgh's development.</p>
+<p>If you're visiting Pittsburgh, this is definitely something to add to your itinerary. Not only do you get a unique transportation experience, but you also get a fantastic introduction to the views of the city and its history.</p>
+
+<h3> The Climb to Saint Mary of the Mount Church</h3>
+<p> Remember that chapel we spotted earlier? Well, we were determined to find it.</p>
+<p>What initially looked like a short walk from the incline station turned into an adventure of its own. We started making our way toward the church, which seemed to be somewhere on the horizon. There were hills, inclines, and plenty of uphill walking. At this point, I was beginning to wonder was the church we had seen in the distance a mirage!</p>
+<p>Eventually, we made it to Saint Mary of the Mount Church, and it was absolutely worth the trek.</p>
+The church features picturesque stained-glass windows that wrap around the building, making it a beautiful sight to see. Between the architecture and the surrounding mountain views, it was one of those unexpected discoveries that made the walk worthwhile.</p>
+<p>Sometimes the places you stumble upon while exploring become some of your favorite travel memories.</p>
+
+<h3> Taking in the Views of Pittsburgh</h3>
+<p>We continued walking and took our time exploring the surrounding area. One thing I appreciated about this part of Pittsburgh was how many opportunities there were to stop, look around, and take in the scenery.</p>
+<p>From different viewpoints, we could see the bridges stretching across the water, the stadiums on either side, and the Strip District below, with its collection of family-owned shops, restaurants, and local businesses.</p>
+<p>The views gave us a different appreciation for Pittsburgh. It wasn't just a city filled with steel history and sports fans; it was a city with beautiful landscapes, architecture, and plenty of character.</p>
+<p>Of course, all that walking eventually caught up with us.</p>
+<p>I love exploring a new destination, but I also know when it's time to take a break and we decided to make our way back down using the Monongahela Incline, another one of Pittsburgh's historic cable railways.</p>
+
+<h3>Dinner in Downtown Pittsburgh</h3>
+<p>After all that walking, we were more than ready to sit down, relax, and enjoy a good meal. We found ourselves at Del Frisco's Double Eagle Steakhouse, where everyone decided to try something different.</p>
+<p>Our table quickly turned into a little bit of everything, between steak, salmon, seared Chilean sea bass, lobster mac and cheese, and lobster bisque, we had more than enough food to share.</p>
+<p>It was one of those dinners where everyone gets something different, and suddenly everybody is reaching across the table to sample someone else's plate. Why order one meal when you can experience several?</p>
+<p>After dinner, we took our time making our way back to the hotel. Day one had given us beautiful fall scenery, a little Pittsburgh history, a church discovery, and plenty of steps. It was time to rest and recharge for another day of exploring.</p>
+
+<h2>Steelers & Mr. Rogers</h2>
+<p>The next morning, we were back at it and our destination was Acrisure Stadium for a behind-the-scenes Pittsburgh Steelers stadium tour.</p>
+<p>However, on the way, we came across the Fred Rogers Memorial Statue along the North Shore.</p>
+<p>Now, if you're familiar with Mr. Rogers, you probably remember the friendly television personality who welcomed everyone into his neighborhood. I have to say, though, they did not do justice to Mr. Rogers statue!</p>
+<p>Unless you read the accompanying plaque, you will have a hard time recognizing who it was supposed to be. And poor Mr. Rogers looked like he was out there freezing. No sweater, no cozy cardigan, nothing!</p> 
+<p>I couldn't help but think that if anyone deserved to be represented in a warm, welcoming sweater, it was him. Still, it was nice to come across a memorial honoring someone from Pennsylvania, who made such a lasting impression on generations of television viewers.</p>
+
+<blockquote>“Discovering the truth about ourselves is a lifetime’s work, but it’s worth the effort.”  - Fred Rogers</blockquote>
+
+<h3>Behind the Scenes: Acrisure Stadium</h3>
+<p>Since we arrived early for our Steelers tour, we took the time to explore the Steelers Pro shop. Now, I'm not necessarily the biggest sports fan, but I can appreciate a good souvenir shop. If I were more into football, I definitely could have found something to take home, as they had everything from shiny Steelers jerseys and team apparel to cornhole sets and all kinds of fan merchandise. Whether you're shopping for yourself or looking for something for the die-hard Steelers fan in your life, there's plenty to browse.</p>
+<p>Once the tour began, we got to experience the stadium and learn more about the history of the Pittsburgh Steelers.</p>
+<p>One interesting fact I learned was how the stadium is shared by the Pittsburgh Steelers and the University of Pittsburgh Panthers football team. I couldn't help wondering how the stadium crew managed the cleanup when they have back-to-back college or professional home games. With games and concerts happening year-round, I'm sure the staff has their work cut out for them!</p>
+<p>We also learned more about the history of the Steelers – because who knew they were the first professional football team to paint their logo on their helmets, or how the terrible towel came to be and of course how the team developed into the franchise that so many fans know and love today.</p>
+</p>Even if you're not a football enthusiast like me, I think stadium tours are a fun way to experience a destination. You get a little history, a behind-the-scenes look at a place you might otherwise only see on television, and a better understanding of the city's culture.</p>
+<p>And for Pittsburgh, the Steelers are definitely part of that culture!</p>
+
+<h3>Lunch, Arcade Games & Bowling at Shorty's</h3>
+<p>After the stadium tour, we made our way to Shorty's, which turned out to be a great way to wrap up our stadium adventure.</p>
+<p>If you're looking for somewhere to eat but don't want your entertainment to stop at the dinner table, this is a fun option. Shorty's combines food with fun family friendly games -- like bowling, and arcade games, making it a great place to spend time with friends or family.</p>
+<p>We grabbed lunch, enjoyed the atmosphere, and had a chance to unwind after another day of exploring. Because apparently, even on vacation, we can't just sit still!</p>
+
+<section class="closing-thoughts">
+<h2>Til Next Time, Pittsburgh!</h2>
+<p>I always like leaving a little something on my travel list for the next visit. There's only so much you can fit into one weekend, and sometimes having a few unexplored places gives you the perfect excuse to come back. For me, those include --  the Cathedral of Learning at the University of Pittsburgh, with its impressive architecture and Nationality Rooms representing cultures from around the world, and The Andy Warhol Museum, dedicated to the life, artwork, and influence of Pittsburgh-born artist Andy Warhol.</p>
+<p>From riding the historic Duquesne Incline and making our way to Saint Mary of the Mount Church to enjoying a delicious dinner at Del Frisco's and stepping inside Acrisure Stadium, we experienced several different sides of the city.</p>
+</p>Pittsburgh surprised me in the best way. Between the beautiful fall foliage, historic inclines, mountain views, local restaurants, and a little Steelers history, there was more to experience than I initially expected. October was the perfect time to visit, with the mountainsides showing off their shades of red, copper, brown, and green.</p>
+
+<p>My biggest takeaway? Pack comfortable walking shoes, stay in a good central location, prepare yourself for a few hills, and keep exact change handy if you're planning to ride the historic inclines. Trust me, your feet will thank you!</p>
+<p>Whether you're planning a weekend getaway with friends, a couples' trip, or simply looking for somewhere different to explore, Pittsburgh deserves a spot on your travel list.</p>
+<p>We came, we explored, we ate well, and we definitely got our steps in. And while we checked quite a few things off our itinerary, Pittsburgh still has a few more adventures waiting for us.</p>
+<p>Until next time, Pittsburgh! Keep the fall colors coming, and I'll be back to explore a little more because Yes, we travel too!</p>
+
+
+          </div>
+
+          <div class="post-tags">
+            <a href="blog.html" class="tag">Pittsburgh </a>
+            <a href="blog.html" class="tag">United States</a>
+            <a href="blog.html" class="tag">Domestic</a>
+            <a href="blog.html" class="tag">Pittsburgh in the Fall</a>
+          </div>
+
+          <div style="display:flex; gap:16px; flex-wrap:wrap; margin-top:40px; padding-top:32px; border-top: 2px dashed var(--line);">
+            <a href="blog.html" class="btn btn--outline-dark">← All Stories</a>
+            <a href="post-pittsburgh.html" class="btn btn--teal">Next:Post Title  →</a>
+          </div>
+
+        </div>
+      </div>
+    </article>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-brand__name">Yes We <span>Travel</span> Too</div>
+          <p>A melanated traveler's journal covering domestic and international adventures — proof there's room at every gate for us.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="blog.html">Journal</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="places.html">Places Traveled</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">TikTok</a></li>
+            <li><a href="mailto:hello@yeswetraveltoo.com">Email</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Yes We Travel Too · Packed light, showed up anyway.</p>
+        <p>Made with ✦ and a lot of boarding passes</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
